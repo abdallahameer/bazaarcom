@@ -1,103 +1,59 @@
+"use client";
+
 import Image from "next/image";
-
-export default function Home() {
+import SudaneesPople from "../assets/homepagephotos/sudaneesPeople.jpg";
+import SudanDesert from "../assets/homepagephotos/SudanDesert.jpeg";
+import { Button } from "@/components/ui/button";
+import { useRouter } from "next/navigation";
+export default function LoginPage() {
+  const router = useRouter();
   return (
-    <div className="font-sans grid grid-rows-[20px_1fr_20px] items-center justify-items-center min-h-screen p-8 pb-20 gap-16 sm:p-20">
-      <main className="flex flex-col gap-[32px] row-start-2 items-center sm:items-start">
+    <div className="text-[#F5E0C8] flex flex-col gap-5 items-center justify-start w-full min-h-screen">
+      <div className="flex gap-5   bg-[#dd9846] p-5 rounded-md">
         <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={180}
-          height={38}
-          priority
+          src={SudaneesPople}
+          alt="sudaneesPeople"
+          className="w-[300px] h-[300px] rounded-md"
         />
-        <ol className="font-mono list-inside list-decimal text-sm/6 text-center sm:text-left">
-          <li className="mb-2 tracking-[-.01em]">
-            Get started by editing{" "}
-            <code className="bg-black/[.05] dark:bg-white/[.06] font-mono font-semibold px-1 py-0.5 rounded">
-              app/page.tsx
-            </code>
-            .
-          </li>
-          <li className="tracking-[-.01em]">
-            Save and see your changes instantly.
-          </li>
-        </ol>
-
-        <div className="flex gap-4 items-center flex-col sm:flex-row">
-          <a
-            className="rounded-full border border-solid border-transparent transition-colors flex items-center justify-center bg-foreground text-background gap-2 hover:bg-[#383838] dark:hover:bg-[#ccc] font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 sm:w-auto"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+        <div className="flex flex-col gap-3">
+          <h1 className="text-5xl">شنو هو "بزاركم"؟</h1>
+          <p className="text-2xl">
+            بزاركم هو موقع سوداني بسيط, فكرته إنك ما تضيع زمنك في المشاوير
+            والتفتيش على البازارات السمحة. نحنا بنسهل ليك تلقى البازار المناسب
+            ليك، نوريك هل فعلاً يستاهل تمشي ولا لأ، وتلقى عروض وسلع وأسعار كويسة
+            من أماكن موثوقة. ودا كلو لو إنت من محبي البازارات وبتحب التمشية
+            والتسوق. أما لو إنت صاحب بازار؟ فهنا الموضوع أحلى! نحنا في "بزاركم"
+            بنوفر ليك خدمة الترويج لبازارك، نساعدك تحجز الطاولة، نجهز ليك
+            المكان، ونوفر ليك كل المستلزمات البتحتاجها — من دون وجع راس. كلو دا
+            بمقابل بسيط جدًا يخليك تركّز في شغلك، ونحن نتكفل بي الباقي.
+          </p>
+          <Button
+            onClick={() => router.push("/login")}
+            className="w-[200px] h-[50px] bg-[#6b2e14] border-none text-[#F5E0C8] border hover:cursor-pointer hover:shadow-[0_0_10px_#F5E0C8] border-[#F5E0C8]"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={20}
-              height={20}
-            />
-            Deploy now
-          </a>
-          <a
-            className="rounded-full border border-solid border-black/[.08] dark:border-white/[.145] transition-colors flex items-center justify-center hover:bg-[#f2f2f2] dark:hover:bg-[#1a1a1a] hover:border-transparent font-medium text-sm sm:text-base h-10 sm:h-12 px-4 sm:px-5 w-full sm:w-auto md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Read our docs
-          </a>
+            جربنا
+          </Button>
         </div>
-      </main>
-      <footer className="row-start-3 flex gap-[24px] flex-wrap items-center justify-center">
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/file.svg"
-            alt="File icon"
-            width={16}
-            height={16}
-          />
-          Learn
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/window.svg"
-            alt="Window icon"
-            width={16}
-            height={16}
-          />
-          Examples
-        </a>
-        <a
-          className="flex items-center gap-2 hover:underline hover:underline-offset-4"
-          href="https://nextjs.org?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          <Image
-            aria-hidden
-            src="/globe.svg"
-            alt="Globe icon"
-            width={16}
-            height={16}
-          />
-          Go to nextjs.org →
-        </a>
-      </footer>
+      </div>
+      <div className="flex gap-5 mb-3 bg-[#dd9846] p-5 rounded-md max-h-[250px]">
+        <div className="flex flex-col gap-3">
+          <h1 className="text-4xl">كيف بدأت فكرة "بزاركم"؟</h1>
+          <p className="text-2xl">
+            القصة بدأت من الجامعة، من وسط القاعات والنقاشات والمشاكل اليومية.
+            عبدالله أمير وخالد المازري – شباب طموحين شافوا كيف الناس بتحب
+            البازارات لكن بتعاني تلاقيها، وكيف أصحاب البازارات بيتعبوا في
+            التنظيم والتجهيز. الفكرة جات من تجارب حقيقية: الزحمة، قلة المعلومات،
+            والمجهود الكبير اللي بتبذلوه الناس عشان ينجح البازار. فقلنا: "ليه ما
+            نعمل حل بسيط؟ ليه ما نوفر منصة تجمع الناس كلها — الزوار وأصحاب
+            البازارات — في مكان واحد منظم وسهل؟" ومن هنا انطلقت فكرة "بزاركم".
+          </p>
+        </div>
+        <Image
+          src={SudanDesert}
+          alt="sudaneesPeople"
+          className="w-[300px]  rounded-md"
+        />
+      </div>
     </div>
   );
 }
