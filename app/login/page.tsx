@@ -25,6 +25,9 @@ export default function Home() {
         endPoint: "login",
         values: formValues,
       }),
+    onSuccess: () => {
+      router.push("homePage");
+    },
   });
   return (
     <div className="flex justify-between items-center w-full h-full text-[#F5E0C8]">
@@ -54,7 +57,9 @@ export default function Home() {
           >
             إنشاء حساب
           </p>
-          <Button className="w-[110px]">تسجيل الدخل</Button>
+          <Button type="submit" className="w-[110px]">
+            تسجيل الدخل
+          </Button>
         </div>
       </form>
       <div className="w-[50%] relative">
